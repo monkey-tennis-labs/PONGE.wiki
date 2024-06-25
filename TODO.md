@@ -1,1 +1,2 @@
-- [ ] 
+- [ ] Add player HEALTH
+- [ ] Alter collision of the ENEMIES to hurt player and not die
